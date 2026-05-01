@@ -3,7 +3,7 @@ import { useState } from 'react'
 
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import SplashScreen from './components/SplashScreen'
+import Splashscreen from './components/Splashscreen'
 
 import Home from './pages/Home'
 import ProductList from './pages/ProductList'
@@ -18,7 +18,7 @@ function App() {
 
   // Splash screen condition
   if (showSplash) {
-    return <SplashScreen onEnter={() => setShowSplash(false)} />
+    return <Splashscreen onEnter={() => setShowSplash(false)} />
   }
 
   return (
