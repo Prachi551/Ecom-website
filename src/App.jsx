@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { useSelector } from 'react-redux'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
-import SplashScreen from './components/SplashScreen'
+import Splashscreen from './components/Splashscreen'
 import Home from './pages/Home'
 import ProductList from './pages/ProductList'
 import ProductDetails from './pages/ProductDetails'
@@ -17,7 +17,7 @@ function App() {
   const isDark = useSelector(state => state.theme.isDark)
 
   if (showSplash) {
-    return <SplashScreen onEnter={() => setShowSplash(false)} />
+    return <Splashscreen onEnter={() => setShowSplash(false)} />
   }
 
   return (
