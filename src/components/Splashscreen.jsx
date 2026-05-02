@@ -11,7 +11,8 @@ const SplashScreen = ({ onEnter }) => {
           Fashion • Electronics • Beauty & More
         </p>
         <p className="text-gray-400 text-sm mt-2">
-          Sabse Saste Daam Pe Shopping Karo!
+          Welcome to Zenvia!!
+          
         </p>
       </div>
 

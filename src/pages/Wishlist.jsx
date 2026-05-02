@@ -3,6 +3,7 @@ import { removeFromWishlist } from '../redux/wishlistSlice'
 import { addToCart } from '../redux/cartSlice'
 import { Link } from 'react-router-dom'
 import { FaTrash } from 'react-icons/fa'
+import { toINR } from '../utils/helper'
 
 const Wishlist = () => {
   const dispatch = useDispatch()
@@ -29,14 +30,14 @@ const Wishlist = () => {
           {wishlistItems.map(item => (
             <div key={item.id} className="bg-white rounded-xl shadow p-4 flex flex-col">
               <img
-                src={item.image}
+                src={item.thumbnail}
                 alt={item.title}
                 className="h-36 object-contain mx-auto"
               />
               <p className="text-sm font-semibold text-primary mt-3 line-clamp-2">
                 {item.title}
               </p>
-              <p className="text-accent font-bold mt-1">${item.price}</p>
+              <p className="text-accent font-bold mt-1">{toINR(item.price)}</p>
 
               <div className="flex gap-2 mt-3">
                 <button

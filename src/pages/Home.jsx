@@ -101,7 +101,7 @@ const Home = () => {
           Welcome to <span className="text-accent">Zenvia</span>
         </h1>
         <p className="text-lg mb-8 text-gray-300 max-w-xl mx-auto">
-          Fashion, Electronics, Beauty & More — Sabse Saste Daam Pe!
+          Fashion, Electronics, Beauty & More — Best Prices Guaranteed! 
         </p>
         <div className="flex gap-4 justify-center flex-wrap">
           <Link to="/products"
@@ -117,8 +117,8 @@ const Home = () => {
 
       {/* Sale Banner */}
       <div className="bg-accent text-white text-center py-3 px-4 font-semibold text-sm">
-        🔥 MEGA SALE — Electronics & Fashion pe 50% tak ki chhoot!
-        <Link to="/products" className="ml-3 underline">Abhi Dekho</Link>
+        🔥 MEGA SALE — Up to 50% Off on Electronics & Fashion!
+<Link to="/products" className="ml-3 underline">Shop Now</Link> 
       </div>
 
       {/* Categories */}
@@ -158,14 +158,14 @@ const Home = () => {
             className="bg-gradient-to-r from-orange-500 to-orange-700 text-white rounded-2xl p-6 flex flex-col gap-2 hover:opacity-90 transition">
             <p className="text-xs uppercase tracking-widest">New Arrivals</p>
             <h3 className="text-2xl font-bold">Men's Shoes 👟</h3>
-            <p className="text-orange-100 text-sm">From ₹2,500</p>
+            <p className="text-orange-100 text-sm">Starting from ₹2,500</p>
             <span className="bg-white text-orange-600 px-3 py-1 rounded-full font-semibold w-fit text-xs">Shop Now →</span>
           </Link>
           <Link to="/products?category=womens-dresses"
             className="bg-gradient-to-r from-pink-500 to-rose-600 text-white rounded-2xl p-6 flex flex-col gap-2 hover:opacity-90 transition">
             <p className="text-xs uppercase tracking-widest">Trending</p>
             <h3 className="text-2xl font-bold">Women's Dresses 👗</h3>
-            <p className="text-pink-100 text-sm">40% tak Off</p>
+            <p className="text-pink-100 text-sm">Up to 40% Off</p>
             <span className="bg-white text-pink-600 px-3 py-1 rounded-full font-semibold w-fit text-xs">Explore →</span>
           </Link>
           <Link to="/products?category=fragrances"
@@ -214,9 +214,8 @@ const Home = () => {
       <div className="max-w-7xl mx-auto px-4 py-6">
         <div className="bg-gradient-to-r from-primary to-slate-700 rounded-2xl p-10 text-white text-center">
           <h2 className="text-3xl font-bold mb-2">🎉 Special Offer!</h2>
-          <p className="text-gray-300 mb-6">Aaj hi order karo — Free Delivery on orders above ₹999!</p>
-          <Link to="/products"
-            className="bg-accent hover:bg-accentHover text-white px-8 py-3 rounded-full font-semibold transition">
+          <p className="text-gray-300 mb-6">Order today — Free Delivery on orders above ₹999!</p>         
+           <Link to="/products" className="bg-accent hover:bg-accentHover text-white px-8 py-3 rounded-full font-semibold transition">
             Shop Now →
           </Link>
         </div>

@@ -21,7 +21,7 @@ const Checkout = () => {
 
   const handleOrder = () => {
     if (!form.name || !form.email || !form.address || !form.city || !form.card) {
-      alert('Saari details bharo!')
+      alert('Please fill all fields!')
       return
     }
     setSuccess(true)
@@ -33,8 +33,8 @@ const Checkout = () => {
     return (
       <div className="min-h-screen bg-lightBg flex flex-col items-center justify-center gap-4">
         <p className="text-6xl">🎉</p>
-        <h2 className="text-3xl font-bold text-green-500">Order Place Ho Gaya!</h2>
-        <p className="text-gray-500">Home page pe ja rahe hain...</p>
+        <h2 className="text-3xl font-bold text-green-500">Order Placed Successfully!</h2>
+        <p className="text-gray-500">Redirecting to home page...</p>
       </div>
     )
   }
@@ -43,15 +43,14 @@ const Checkout = () => {
     <div className="bg-lightBg min-h-screen py-10 px-4">
       <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
 
-        {/* Form */}
         <div className="bg-white rounded-2xl shadow p-6 flex flex-col gap-4">
           <h2 className="text-2xl font-bold text-primary">📦 Delivery Details</h2>
 
           {[
-            { label: 'Poora Naam', name: 'name', type: 'text' },
+            { label: 'Full Name', name: 'name', type: 'text' },
             { label: 'Email', name: 'email', type: 'email' },
             { label: 'Address', name: 'address', type: 'text' },
-            { label: 'Shehar', name: 'city', type: 'text' },
+            { label: 'City', name: 'city', type: 'text' },
             { label: 'Card Number', name: 'card', type: 'text' },
           ].map(field => (
             <div key={field.name}>
@@ -68,7 +67,6 @@ const Checkout = () => {
           ))}
         </div>
 
-        {/* Order Summary */}
         <div className="bg-white rounded-2xl shadow p-6 flex flex-col gap-4">
           <h2 className="text-2xl font-bold text-primary">🧾 Order Summary</h2>
 
@@ -90,7 +88,7 @@ const Checkout = () => {
             onClick={handleOrder}
             className="w-full bg-accent hover:bg-accentHover text-white py-3 rounded-xl font-semibold mt-4 transition"
           >
-            Order Karo 🎉
+            Place Order 🎉
           </button>
         </div>
 
@@ -99,4 +97,4 @@ const Checkout = () => {
   )
 }
 
-export default Checkout
+export default Checkout 

@@ -7,16 +7,15 @@ import { toINR } from '../utils/helper'
 const Cart = () => {
   const dispatch = useDispatch()
   const cartItems = useSelector(state => state.cart.items)
-  const total = cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0) 
-
+  const total = cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0)
 
   if (cartItems.length === 0) {
     return (
       <div className="min-h-screen bg-lightBg flex flex-col items-center justify-center gap-4">
         <p className="text-6xl">🛒</p>
-        <h2 className="text-2xl font-bold text-primary">Cart Khali Hai!</h2> 
+        <h2 className="text-2xl font-bold text-primary">Your Cart is Empty!</h2>
         <Link to="/products" className="bg-accent text-white px-6 py-3 rounded-xl hover:bg-accentHover">
-          Shopping Karo
+          Shop Now
         </Link>
       </div>
     )
@@ -25,7 +24,7 @@ const Cart = () => {
   return (
     <div className="bg-lightBg min-h-screen py-10 px-4">
       <div className="max-w-5xl mx-auto">
-        <h1 className="text-3xl font-bold text-primary mb-6">🛒 Aapka Cart</h1>
+        <h1 className="text-3xl font-bold text-primary mb-6">🛒 Your Cart</h1>
 
         <div className="flex flex-col gap-4">
           {cartItems.map(item => (
@@ -61,11 +60,11 @@ const Cart = () => {
               onClick={() => dispatch(clearCart())}
               className="px-6 py-3 border-2 border-red-400 text-red-400 rounded-xl hover:bg-red-400 hover:text-white transition"
             >
-              Cart Saaf Karo
+              Clear Cart
             </button>
             <Link to="/checkout"
               className="px-6 py-3 bg-accent text-white rounded-xl hover:bg-accentHover transition font-semibold">
-              Checkout Karo →
+              Proceed to Checkout →
             </Link>
           </div>
         </div>
@@ -74,4 +73,4 @@ const Cart = () => {
   )
 }
 
-export default Cart 
+export default Cart

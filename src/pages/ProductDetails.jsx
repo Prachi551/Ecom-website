@@ -40,7 +40,7 @@ const ProductDetails = () => {
 
       <div className="max-w-5xl mx-auto mb-4">
         <Link to="/products" className="flex items-center gap-2 text-accent hover:underline text-sm">
-          <FaArrowLeft /> Products Pe Wapas Jao
+          <FaArrowLeft /> Back to Products
         </Link>
       </div>
 
@@ -86,7 +86,7 @@ const ProductDetails = () => {
               ))}
             </div>
             <span className="text-sm text-gray-500">
-              {product.rating} · {product.stock} stock mein hai
+              {product.rating} · {product.stock} in stock
             </span>
           </div>
 
@@ -107,7 +107,7 @@ const ProductDetails = () => {
               className={`flex-1 flex items-center justify-center gap-2 py-3 rounded-xl text-white font-semibold transition ${added ? 'bg-green-500' : 'bg-accent hover:bg-accentHover'}`}
             >
               <FaShoppingCart />
-              {added ? 'Cart Mein Add Ho Gaya! ✓' : 'Cart Mein Daalo'}
+              {added ? 'Added to Cart! ✓' : 'Add to Cart'}
             </button>
 
             <button
@@ -137,4 +137,4 @@ const ProductDetails = () => {
   )
 }
 
-export default ProductDetails
+export default ProductDetails 
