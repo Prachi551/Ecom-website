@@ -41,7 +41,7 @@ const ProductCard = ({ product }) => {
       </Link>
 
       <div className="p-3 flex flex-col flex-1">
-        <span className="text-xs text-orange-400 uppercase font-semibold">
+        <span className="text-xs text-accent uppercase font-semibold">
           {product.category}
         </span>
 
